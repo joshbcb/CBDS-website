@@ -1,27 +1,6 @@
 {
   "events": [
     {
-      "title": "Ballroom Pose Lines Wednesday Intensive",
-      "date": "Wednesdays in November",
-      "time": "8-9 PM",
-      "description": "Explore Ballroom Pose Lines and add elegance to your dancing!",
-      "image": "/uploads/events/ballroom-pose-lines.png"
-    },
-    {
-      "title": "Dancegiving",
-      "date": "November 21st",
-      "time": "7-10 PM",
-      "description": "Join your Classic Ballroom family for a Thanksgiving Potluck Party!  Enjoy good fun, friends, and dancing!",
-      "image": "/uploads/events/dancegiving-2026.png"
-    },
-    {
-      "title": "Winter Gala",
-      "date": "December 5th",
-      "time": "7-10 PM",
-      "description": "Join us for an elegant evening of dinner and dancing!  ",
-      "image": "/uploads/events/screen-shot-2026-11-04-at-6.51.54-pm.png"
-    },
-    {
       "title": "New Year's Eve Party",
       "date": "December 31st",
       "time": "9 PM - 1 AM",
@@ -34,6 +13,13 @@
       "time": "6 - 7 PM",
       "description": "Join us for Kids Class and prepare for a performance at our Winter Gala on December 5th!",
       "image": "/uploads/events/screen-shot-2026-11-08-at-1.28.22-pm.png"
+    },
+    {
+      "title": "Cookies and Milk and Ugly Sweater Party",
+      "date": "Sunday, December 20th",
+      "time": "1-3 PM",
+      "description": "Join us for our third annual Cookies and Milk and Ugly Sweater Party.  A prize will be awarded for the ugliest/most festive sweater!",
+      "image": "/uploads/events/screen-shot-2026-10-30-at-7.29.36-pm.png"
     }
   ]
 }
